@@ -1,0 +1,5 @@
+# Private email credentials
+/config/email.php
+
+# Composer dependencies
+/vendor/
